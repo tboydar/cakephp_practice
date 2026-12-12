@@ -17,3 +17,8 @@ app/Config/Schema/i18n.sql
 app/Config/routes.php
 app/Config/Schema/sessions.php
 app/Config/Schema/sessions.sql
+
+# Local sync metadata and editor swap files
+/_gsdata_/
+*.swp
+*.swo
